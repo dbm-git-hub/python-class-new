@@ -29,7 +29,7 @@
 # names.remove("Shyam") #remove informed items
 # print(names)
 
-names = ["Ram", "Hari", "Sita", "Shyam", "Gopal", "Shree"]
+#names = ["Ram", "Hari", "Sita", "Shyam", "Gopal", "Shree"]
 # names.pop() #last items remove
 # print(names)
 
@@ -42,3 +42,8 @@ names = ["Ram", "Hari", "Sita", "Shyam", "Gopal", "Shree"]
 
 # names.clear()
 # print(names)
+
+# names = ["Ram", "Hari", "Sita", "Shyam", "Gopal", "Shree"]
+# names.sort()
+# print(names)
+
